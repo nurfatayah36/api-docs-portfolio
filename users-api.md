@@ -13,7 +13,7 @@ Mengambil detail informasi satu pengguna berdasarkan `id`.
 | :--- | :--- | :--- | :--- |
 | `id` | `integer` | Ya | ID unik pengguna (contoh: `1`). |
 
-#### Contoh Response (`200 OK`)
+#### Response (`200 OK`)
 
 ```json
 {
