@@ -18,6 +18,6 @@ Repositori ini mendokumentasikan proses belajar **API Documentation** secara *ha
 - [x] Eksperimen & dokumentasi *nested route* vs *query parameter* -> [Posts & Comments API Documentation](./comments-api.md)
 - [ ] Dokumentasi operasi tulis/ubah data (`POST`, `PUT`/`PATCH`, `DELETE`) & *error handling* lanjutan
 ## Catatan Proses Belajar (Learning Log)
-- **Hal yang dipelajari:** Cara membaca struktur JSON bersarang (*nested object*) dan membedakan respons sukses (`200 OK`) serta error (`404 Not Found`), serta merapikan format Markdown.
-- **Hal yang dipelajari:** Cara membaca struktur JSON bersarang (*nested object*), merapikan format Markdown, dan membandingkan *nested route* (`/posts/{postId}/comments`) dengan *query parameter* (`/comments?postId=...`) termasuk kasus kosong (`[]` pada `200 OK`).
+- **Hal yang dipelajari Minggu 1:** Cara membaca struktur JSON bersarang (*nested object*) dan membedakan respons sukses (`200 OK`) serta error (`404 Not Found`), serta merapikan format Markdown.
+- **Hal yang dipelajari Minggu 2:** Cara membaca struktur JSON bersarang (*nested object*), merapikan format Markdown, dan membandingkan *nested route* (`/posts/{postId}/comments`) dengan *query parameter* (`/comments?postId=...`) termasuk kasus kosong (`[]` pada `200 OK`).
 - **Tantangan & solusi:** Menjaga performa laptop Intel Celeron agar tetap ringan dengan memakai alur berbasis browser (*Hoppscotch*, *StackEdit*, dan *GitHub*), serta merapikan format link URL agar tidak mengganda, serta menguji langsung hasil *response* agar tidak menebak-nebak kesamaan atau perbedaan data.
